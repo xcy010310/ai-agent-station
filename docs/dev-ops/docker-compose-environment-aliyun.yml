@@ -111,7 +111,7 @@ services:
 
   # pg 管理工具
   pgadmin:
-    image: dpage/pgadmin4:9.1.0
+    image: registry.cn-hangzhou.aliyuncs.com/xfg-studio/pgadmin4:9.1.0
     container_name: vector_db_admin
     restart: always
     ports:

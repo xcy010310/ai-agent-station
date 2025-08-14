@@ -18,7 +18,7 @@ services:
       - TZ=PRC
       - SERVER_PORT=8101
       - CSDN_API_CATEGORIES=Java场景面试宝典
-      - CSDN_API_COOKIE=uuid_tt_dd=10_37460597350-1744844879196-503换成你的cookie
+      - CSDN_API_COOKIE=uuid_tt_dd=10_37043508540-1751437823459-983505; fid=20_41490381210-1751437824700-077183; loginbox_strategy=%7B%22blog-threeH-dialog-exp11tipShowTimes%22%3A1%2C%22blog-threeH-dialog-exp11%22%3A1751618810515%7D; UserName=2501_91483638; UserInfo=ecbc7c7ea7554f7a834547ebfcddf7ce; UserToken=ecbc7c7ea7554f7a834547ebfcddf7ce; UserNick=2501_91483638; AU=BD5; UN=2501_91483638; BT=1751942885548; p_uid=U010000; c_ab_test=1; csdn_newcert_2501_91483638=1; Hm_ct_6bcd52f51e9b3dce32bec4a3997715ac=6525*1*10_37043508540-1751437823459-983505^!5744*1*2501_91483638; FCNEC=%5B%5B%22AKsRol9aGOv_9siPQqWjhxO6Kl-de6onXdkdYrwoTHq6IErYs2Un5F5Fo7ThpMZJR3o0W4fz3mXRtINlELhfVvcyw6PdegeceNbmPcYimpg_MO721j7uxxmh7pahXcKOjEdP5x4tLdVkhUOMtaBacNyA1CHjen-OGA%3D%3D%22%5D%5D; _ga_7W1N0GEY1P=GS2.1.s1753797213^$o4^$g0^$t1753797213^$j60^$l0^$h0; dc_session_id=10_1753886524389.640391; c_segment=1; dc_sid=0a242b08ba52ce1bedb6b00b3d80cf8a; Hm_lvt_6bcd52f51e9b3dce32bec4a3997715ac=1751942822,1753014721,1753797213,1753886527; HMACCOUNT=C691D6CBCABEF5E7; _gid=GA1.2.165845226.1753886529; _ga=GA1.1.900358599.1751437828; _ga_JJBD2VG1H7=GS2.1.s1753886529^$o3^$g0^$t1753886533^$j56^$l0^$h0; _clck=1u1dqit%7C2%7Cfy1%7C0%7C2009; __gads=ID=455c85e2a4a88740:T=1751618812:RT=1753888183:S=ALNI_MaduR3W4ORhzwP502hlE57bUESM3w; __gpi=UID=000011485a6609dc:T=1751618812:RT=1753888183:S=ALNI_Mapy-b7viZ9XtODr1U-XGuwlokMsg; __eoi=ID=45c7bac64b444d52:T=1751618812:RT=1753888183:S=AA-Afja8Ml3vyA9xumqyXuarXHwx; _clsk=jwc97b%7C1753888227789%7C10%7C0%7Cb.clarity.ms%2Fcollect; c_first_ref=articles.zsxq.com; c_first_page=https%3A//editor.csdn.net/md/; c_dsid=11_1753888397582.806957; Hm_lpvt_6bcd52f51e9b3dce32bec4a3997715ac=1753888398; c_pref=https%3A//articles.zsxq.com/; c_ref=https%3A//editor.csdn.net/; c_page_id=default; log_Id_pv=23; log_Id_view=562; dc_tos=t07wzq; log_Id_click=26}
     logging:
       driver: "json-file"
       options:
@@ -41,11 +41,11 @@ services:
     environment:
       - TZ=PRC
       - SERVER_PORT=8102
-      - WEIXIN_API_ORIGINAL_ID=gh_e067c267e056
-      - WEIXIN_API_APP_ID=wx5a228ff69e28a91f
-      - WEIXIN_API_APP_SECRET=0bea03aa1310bac050aae79dd8703928
-      - WEIXIN_API_TEMPLATE_ID=O8qI6gy75F-bXfPiQugInTMLA0MRzaMff9WSBb16cFk
-      - WEIXIN_API_TOUSER=or0Ab6ivwmypESVp_bYuk92T6SvU
+      - WEIXIN_API_ORIGINAL_ID=gh_d3eae045be35
+      - WEIXIN_API_APP_ID=wxf523c0ec3afad878
+      - WEIXIN_API_APP_SECRET=1e4eafb94ea6b23b48ea76dc35aebd4a
+      - WEIXIN_API_TEMPLATE_ID=4UNJGi0n5rLorwX-ExfXyV3FS9UF4DH1FfCG8xNlDcQ
+      - WEIXIN_API_TOUSER=opRPV7YQrBSrb3ayEALXYPXrHRLk
     logging:
       driver: "json-file"
       options:
