@@ -45,6 +45,10 @@ spring:
     openai:
       base-url: https://xiaoai.plus
       api-key: sk-cPAYZmx5eMmVBd4PMg8XRgV74j3XmctBMvU3NKTuN37jLKZc
+    agent:
+      auto-config:
+        enabled: true
+        client-ids: 3101,3102,3103,3104
 
 # 日志
 logging:
