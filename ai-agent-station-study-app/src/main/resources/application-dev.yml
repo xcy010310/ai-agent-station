@@ -43,7 +43,7 @@ spring:
         connection-timeout: 30000
   ai:
     openai:
-      base-url: https://xiaoai.plus/v1
+      base-url: https://xiaoai.plus
       api-key: sk-cPAYZmx5eMmVBd4PMg8XRgV74j3XmctBMvU3NKTuN37jLKZc
 
 # 日志
