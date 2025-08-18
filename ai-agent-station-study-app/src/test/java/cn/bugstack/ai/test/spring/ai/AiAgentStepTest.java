@@ -61,7 +61,7 @@ public class AiAgentStepTest {
     public McpSyncClient stdioMcpClientElasticsearch() {
 
         Map<String, String> env = new HashMap<>();
-        env.put("ES_URL", "http://127.0.0.1:9200");
+        env.put("ES_URL", "http://192.168.1.108:9200");
         env.put("ES_API_KEY", "none");
 
         var stdioParams = ServerParameters.builder("npx")
