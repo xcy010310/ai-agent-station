@@ -31,6 +31,7 @@ public class AiClientModelLoadDataStrategy implements ILoadDataStrategy {
 
     @Override
     public void loadData(ArmoryCommandEntity armoryCommandEntity, DefaultArmoryStrategyFactory.DynamicContext dynamicContext) {
+        log.info("loadData armoryCommandEntity={}", armoryCommandEntity);
         List<String> modelIdList = armoryCommandEntity.getCommandIdList();
 
         CompletableFuture<List<AiClientApiVO>> aiClientApiListFuture = CompletableFuture.supplyAsync(() -> {

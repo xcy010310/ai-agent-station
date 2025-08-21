@@ -46,13 +46,13 @@ public class AiSearchMCPTest {
                         .build())
                 .build();
 
-        ChatResponse call = chatModel.call(Prompt.builder().messages(new UserMessage("搜索小傅哥技术博客有哪些项目")).build());
+        ChatResponse call = chatModel.call(Prompt.builder().messages(new UserMessage("搜索一下王健林的信息")).build());
         log.info("测试结果:{}", JSON.toJSONString(call.getResult()));
     }
 
     public McpSyncClient sseMcpClient() {
         HttpClientSseClientTransport sseClientTransport = HttpClientSseClientTransport.builder("http://appbuilder.baidu.com/v2/ai_search/mcp/")
-                .sseEndpoint("sse?api_key=bce-v3/ALTAK-ZuyALjQwP5oUrDqtpiQ4f/7b68a3acbb31f176f8156981e0e39907117b1a49")
+                .sseEndpoint("sse?api_key=Bearer+bce-v3/ALTAK-ZuyALjQwP5oUrDqtpiQ4f/7b68a3acbb31f176f8156981e0e39907117b1a49")
                 .build();
 
         McpSyncClient mcpSyncClient = McpClient.sync(sseClientTransport).requestTimeout(Duration.ofMinutes(360)).build();

@@ -34,6 +34,8 @@ public class RootNode extends AbstractArmorySupport {
     @Override
     protected void multiThread(ArmoryCommandEntity requestParameter, DefaultArmoryStrategyFactory.DynamicContext dynamicContext) throws ExecutionException, InterruptedException, TimeoutException {
         // 加载数据
+        log.info("multiThread requestParameter={}", JSON.toJSONString(requestParameter));
+        log.info("multiThread ILoadDataStrategy={}", requestParameter.getLoadDataStrategy());
         ILoadDataStrategy loadDataStrategy = loadDataStrategyMap.get(requestParameter.getLoadDataStrategy());
         loadDataStrategy.loadData(requestParameter, dynamicContext);
     }
